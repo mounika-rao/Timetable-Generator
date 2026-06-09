@@ -1,0 +1,277 @@
+-------------------------- STATISTICS --------------------------
+
+Hard constraints satisfied: 100.00 %
+Soft constraints satisfied: 100.00 %
+
+TOTAL empty space for all GROUPS and all days: 6
+MAX empty space for GROUP in day: 1
+AVERAGE empty space for GROUPS per week: 6.00
+
+TOTAL empty space for all TEACHERS and all days: 7
+MAX empty space for TEACHER in day: 3
+AVERAGE empty space for TEACHERS per week: 0.50
+
+NO hours without classes.
+
+--------------------------- SCHEDULE ---------------------------
+
+Class 24
+Teacher: K. Padma 
+Subject: JAVA 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: MON 3:15-4:15
+
+Class 7
+Teacher: K. Murali Krishna 
+Subject: CN 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: TUE 9:30-10:30
+
+Class 9
+Teacher: K. Padma 
+Subject: JAVA 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: TUE 11:30-12:40
+
+Class 14
+Teacher: External CRT Faculty 
+Subject: CRT LAB-IV 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: FRI 2:15-3:15
+
+Class 4
+Teacher: Dr. Abdul Azeem 
+Subject: CO & IOT LAB 
+Groups: 1 
+Type: L 
+Duration: 2 hour(s)
+Classroom: IT-117
+Time: WED 9:30-10:30
+
+Class 15
+Teacher: K. Padma 
+Subject: JAVA 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: FRI 9:30-10:30
+
+Class 1
+Teacher: Dr. Abdul Azeem 
+Subject: CO & ALP 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: MON 2:15-3:15
+
+Class 10
+Teacher: External CRT Faculty 
+Subject: CRT 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: FRI 12:40-1:40
+
+Class 20
+Teacher: K. Padma 
+Subject: JAVA LAB-VI 
+Groups: 1 
+Type: L 
+Duration: 2 hour(s)
+Classroom: IT-117
+Time: TUE 2:15-3:15
+
+Class 17
+Teacher: External CRT Faculty 
+Subject: CRT 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: THU 10:30-11:30
+
+Class 8
+Teacher: B. Janaiah 
+Subject: DAA 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: FRI 3:15-4:15
+
+Class 22
+Teacher: T. Sujanavan 
+Subject: IOTA 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: TUE 12:40-1:40
+
+Class 25
+Teacher: K. Murali Krishna 
+Subject: CN LAB-VI 
+Groups: 1 
+Type: L 
+Duration: 2 hour(s)
+Classroom: IT-117
+Time: MON 11:30-12:40
+
+Class 28
+Teacher: External CRT Faculty 
+Subject: TUTORIAL 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: THU 3:15-4:15
+
+Class 2
+Teacher: K. Murali Krishna 
+Subject: CN 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: WED 2:15-3:15
+
+Class 21
+Teacher: K. Murali Krishna 
+Subject: CN 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: FRI 10:30-11:30
+
+Class 23
+Teacher: B. Janaiah 
+Subject: DAA 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: WED 3:15-4:15
+
+Class 12
+Teacher: K. Murali Krishna 
+Subject: CN 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: THU 2:15-3:15
+
+Class 18
+Teacher: Dr. Abdul Azeem 
+Subject: CO & ALP 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: THU 9:30-10:30
+
+Class 19
+Teacher: T. Srikanth 
+Subject: DM 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: WED 11:30-12:40
+
+Class 29
+Teacher: External CRT Faculty 
+Subject: COUNSELLING 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: THU 12:40-1:40
+
+Class 13
+Teacher: T. Sujanavan 
+Subject: IOTA 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: THU 11:30-12:40
+
+Class 5
+Teacher: External CRT Faculty 
+Subject: CRT 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: MON 9:30-10:30
+
+Class 11
+Teacher: Dr. Abdul Azeem 
+Subject: CO & ALP 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: FRI 11:30-12:40
+
+Class 26
+Teacher: K. Padma 
+Subject: JAVA LAB-VI 
+Groups: 1 
+Type: L 
+Duration: 2 hour(s)
+Classroom: IT-117
+Time: SAT 9:30-10:30
+
+Class 27
+Teacher: Dr. V. Sridhar 
+Subject: INDUSTRY TRAINING 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: SAT 11:30-12:40
+
+Class 3
+Teacher: B. Janaiah 
+Subject: DAA 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: SAT 12:40-1:40
+
+Class 6
+Teacher: T. Sujanavan 
+Subject: IOTA 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: SAT 2:15-3:15
+
+Class 16
+Teacher: T. Srikanth 
+Subject: DM 
+Groups: 1 
+Type: L 
+Duration: 1 hour(s)
+Classroom: IT-117
+Time: SAT 3:15-4:15

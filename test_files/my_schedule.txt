@@ -1,0 +1,61 @@
+# Teachers
+1,K. Padma
+2,Dr. Abdul Azeem
+3,T. Sujanavan
+4,B. Janaiah
+5,K. Murali Krishna
+6,T. Srikanth
+7,Dr. Namitha Parati
+8,Phani Prasad
+9,T. Lakshmi
+10,N. Sabitha
+11,P. Ashwini
+12,Dr. V. Sridhar
+13,P. Neelakanta Rao
+14,External CRT Faculty
+
+# Classrooms
+1,IT-117,50
+2,CS-305,30
+
+# Classes
+# Monday
+1,2,CO & ALP,L,1,1
+2,5,CN,L,1,1
+3,4,DAA,L,1,1
+4,2,CO & IOT LAB,L,2,1
+5,14,CRT,L,1,1
+
+# Tuesday
+6,3,IOTA,L,1,1
+7,5,CN,L,1,1
+8,4,DAA,L,1,1
+9,1,JAVA,L,1,1
+10,14,CRT,L,1,1
+11,2,CO & ALP,L,1,1
+
+# Wednesday
+12,5,CN,L,1,1
+13,3,IOTA,L,1,1
+14,14,CRT LAB-IV,L,1,1
+15,1,JAVA,L,1,1
+16,6,DM,L,1,1
+
+# Thursday
+17,14,CRT,L,1,1
+18,2,CO & ALP,L,1,1
+19,6,DM,L,1,1
+20,1,JAVA LAB-VI,L,2,1
+
+# Friday
+21,5,CN,L,1,1
+22,3,IOTA,L,1,1
+23,4,DAA,L,1,1
+24,1,JAVA,L,1,1
+25,5,CN LAB-VI,L,2,1
+
+# Saturday
+26,1,JAVA LAB-VI,L,2,1
+27,12,INDUSTRY TRAINING,L,1,1
+28,14,TUTORIAL,L,1,1
+29,14,COUNSELLING,L,1,1
